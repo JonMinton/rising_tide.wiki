@@ -1,0 +1,1 @@
+On the paper, Martin has suggested, if possible, for figure 4 to also replicate the first graph for the USA also as a comparison to see the difference in what happens when things fall out of lockstep (1947, 1975, 2017). Might you have time to do this by any chance? I’m sorry to ask, I am just woefully poor at this side of things!
